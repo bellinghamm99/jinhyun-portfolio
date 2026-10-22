@@ -1,0 +1,9 @@
+Prototype image source URLs used in data.js:
+- NIGHT CROWS: https://cdn-icon.bluestacks.com/AY48JpVn5DHbCBFv_3FJTwG16bpo-hb4UzEXd0x_acPMPUmaLRbgAKno2pwTovg9P6F3St0ys6PmUfv-KdpC8G8%3Ds0
+- Rememento – White Shadow: https://p2.bahamut.com.tw/B/2KU/63/dfe91a5637f2455559a41eb9dd1t9775.JPG?v=1740456462324
+- WEMIX PLAY: https://cache.wemixplay.com/WEMIXPLAY/og-image/wemixplay-og.png
+- ArcheWorld: https://appmycard520.blob.core.windows.net/image/news/202209/02/160837/1.webp
+- ArcheAge: https://p2.bahamut.com.tw/B/2KU/10/8bf733fdd19dc474f2916e14af1sdoe5.JPG
+- Diablo II: Resurrected: https://media.gq.com.tw/photos/668d141d9c6fdcd31107f2cc/3%3A2/w_1080%2Ch_720%2Cc_limit/d2r%20%282%29.jpg
+
+These are for prototype/mockup use. Verify usage rights or replace with approved assets before public deployment.
