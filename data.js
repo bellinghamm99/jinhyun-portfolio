@@ -7,7 +7,7 @@
 */
 window.PORTFOLIO_DATA = {
   timeline: [
-    { year: "2025 — NOW", company: "MAD ENGINE", role: "Global Business PM · NIGHT CROWS Global" },
+    { year: "2025 — NOW", company: "MADNGINE", role: "Global Business PM · NIGHT CROWS Global" },
     { year: "2024 — 2025", company: "BLACKSTORM", role: "Game Business PM · Rememento / New Business" },
     { year: "2023 — 2024", company: "WEMADE", role: "Onboarding Game Business PM · WEMIX PLAY" },
     { year: "2022 — 2023", company: "XLGAMES", role: "Global Business · ArcheWorld / ArcheAge" },
@@ -17,7 +17,7 @@ window.PORTFOLIO_DATA = {
  career: [
   {
     period: "2025.06 — PRESENT",
-    company: "MAD ENGINE",
+    company: "MADNGINE",
     relatedProject: "night-crows",
     role: "Global Business PM",
     summary: "NIGHT CROWS Global의 시즌 콘텐츠와 Web3 신규 프로덕트를 기획하고, 개발팀·WEMADE와 출시 및 운영을 연결하고 있습니다.",
@@ -84,7 +84,7 @@ window.PORTFOLIO_DATA = {
 
   projects: [
     {
-      id:"night-crows",index:"01",title:"NIGHT CROWS GLOBAL",company:"MAD ENGINE",period:"2025 — PRESENT",
+      id:"night-crows",index:"01",title:"NIGHT CROWS GLOBAL",company:"MADNGINE",period:"2025 — PRESENT",
       category:"PRODUCT · LIVE SERVICE · WEB3",image:"assets/projects/night-crows.jpg",fallback:"assets/projects/night-crows.jpg",
       highlight:"시즌형 콘텐츠부터 Web3 신규 프로덕트·게임 경제 분석까지",summary:"글로벌 시즌 콘텐츠 5개 출시를 관리하고, NFT 스테이킹 시스템 기획과 경제 데이터 분석을 수행했습니다.",
       result:"5개 시즌 출시 관리 · 신규 BM 및 토큰 경제 구조 검토",tags:["Product Planning","System Design","Data Analysis"],
@@ -124,11 +124,11 @@ window.PORTFOLIO_DATA = {
       note:"VIP 시스템은 실제 적용 사례가 아니라 벤치마킹 및 개선 제안입니다."
     },
     {
-      id:"business-development",index:"06",title:"NEW BUSINESS & STRATEGY",company:"BLACKSTORM / MAD ENGINE",period:"2024 — 2026",
+      id:"business-development",index:"06",title:"NEW BUSINESS & STRATEGY",company:"BLACKSTORM / MADNGINE",period:"2024 — 2026",
       category:"NEW BUSINESS · RESEARCH",image:"assets/projects/business-development.jpg",fallback:"assets/projects/business-development.jpg",
       highlight:"신규 게임 사업화·Web3 경쟁 전략·블록체인 인프라 검토",summary:"신규 프로젝트의 사업화와 글로벌 출시 준비, Web3 MMORPG 경쟁력 및 새로운 블록체인 기술 도입 가능성을 검토했습니다.",
       result:"신사업 피칭·4개 게임 벤치마크·SUI 등 체인 기술 검토",tags:["New Business","Market Intelligence","Blockchain"],
-      contributions:["[BLACKSTORM] 신규 MMORPG의 시장 경쟁력과 사업화 가능성을 검토하고, BM·개발 마일스톤·글로벌 출시 방향을 반영한 투자 및 파트너십 피칭 지원","[MAD ENGINE] 주요 Web3 MMORPG의 콘텐츠·토크노믹스·이용자 경제 구조를 비교하여 사업적 시사점과 개선 방향 도출","[MAD ENGINE] SUI 등 주요 블록체인의 기술 구조·생태계·가스비·사용자 온보딩 환경을 검토하여 게임 서비스 적용 가능성 평가","[MAD ENGINE] USDT·USDC 스테이블코인의 게임 내 활용과 브리지·지갑·트랜잭션 UX 관련 도입 리스크 검토","[MAD ENGINE] WEMIX$ 서비스 종료 등 외부 정책 변경을 선제적으로 파악하고, 퍼블리셔와 서비스 영향 최소화 대응 방향 조율"],
+      contributions:["[BLACKSTORM] 신규 MMORPG의 시장 경쟁력과 사업화 가능성을 검토하고, BM·개발 마일스톤·글로벌 출시 방향을 반영한 투자 및 파트너십 피칭 지원","[MADNGINE] 주요 Web3 MMORPG의 콘텐츠·토크노믹스·이용자 경제 구조를 비교하여 사업적 시사점과 개선 방향 도출","[MADNGINE] SUI 등 주요 블록체인의 기술 구조·생태계·가스비·사용자 온보딩 환경을 검토하여 게임 서비스 적용 가능성 평가","[MADNGINE] USDT·USDC 스테이블코인의 게임 내 활용과 브리지·지갑·트랜잭션 UX 관련 도입 리스크 검토","[MADNGINE] WEMIX$ 서비스 종료 등 외부 정책 변경을 선제적으로 파악하고, 퍼블리셔와 서비스 영향 최소화 대응 방향 조율"],
       note:"다른 회사·시기의 문서를 하나의 역량 갤러리로 묶었으며, 회사별 작성 시점은 작업물에 별도로 표기했습니다."
     }
   ],
