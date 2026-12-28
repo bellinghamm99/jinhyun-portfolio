@@ -86,23 +86,7 @@ window.PORTFOLIO_DATA = {
 
   projects: [
     {
-      id:"night-crows",index:"01",title:"NIGHT CROWS GLOBAL",company:"MADNGINE",period:"2025 — PRESENT",
-      category:"PRODUCT · LIVE SERVICE · WEB3",image:"assets/projects/night-crows.jpg",fallback:"assets/projects/night-crows.jpg",
-      highlight:"글로벌 라이브 서비스 지표 분석과 시즌 콘텐츠 운영",summary:"DAU·MAU·PU 및 이용자 행동 데이터를 분석하고, 시즌 장비 BM 기획부터 개발 협업·QA·출시까지 글로벌 라이브 서비스 운영을 관리했습니다.",
-      result:"5개 시즌 출시 관리 · 신규 BM 및 토큰 경제 구조 검토",tags:["Product Planning","System Design","Data Analysis"],
-      contributions:["시즌 2~6 장비의 효과·능력치·성장 구조를 검토하고, 기획부터 개발 협업·QA·출시까지 총 5개 시즌의 전 과정 관리","개발팀과 글로벌 퍼블리셔 WEMADE 사이에서 시즌별 요구사항·밸런스 조정안·출시 일정 및 주요 이슈 조율","NFT Staking Web Game의 콘셉트·기능 구조·보상 계산식을 기획하고, 퍼블리셔 개발 조직과 협업해 서비스 출시 추진","DAU·MAU·PU와 토큰 소비·현금화 이용자 데이터를 분석하여 신규 토큰 경제 구조 및 디지털자산 정책 방향 제안","신규 BM 운영 지표와 토큰 경제 변화를 검토하고, 후속 시즌의 콘텐츠·밸런스 개선 방향 도출"],
-      note:"다양한 운영·경제 분석 자료를 대표 사례와 추가 연구로 구분해 배치했습니다."
-    },
-    {
-      id:"rememento",index:"02",title:"REMEMENTO – WHITE SHADOW",company:"BLACKSTORM",period:"2024 — 2025",
-      category:"LAUNCH · BUSINESS · OPERATIONS",image:"assets/projects/rememento.webp",fallback:"assets/projects/rememento.webp",
-      highlight:"글로벌 출시 준비와 Workflow·운영툴 개선",summary:"신작 RPG의 출시 준비와 사업 자료, 오프라인 행사, CBT 피드백 및 주요 서비스 지표 검토를 지원했습니다.",
-      result:"국내 출시·AGF 2024 · CBT 이슈 대응",tags:["Launch Management","Event Planning","KPI"],
-      contributions:["국내 출시 전략과 마스터 일정을 수립하고, 개발·QA·운영·현지화 조직 간 업무 의존성과 출시 준비 일정 관리","Epic Games 북미 담당자와 협업하며 SDK 연동, 빌드 제출, 플랫폼 심사 및 개발자 콘솔 운영 등 출시 실무 담당","운영 효율화를 위한 Workflow 개선 및 운영툴 기능·요구사항 기획, 유관 부서 간 업무 프로세스와 서비스 대응 체계 정비","AGF 2024 전시 부스·굿즈·프로모션을 기획하고 외부 제작사 및 내부 조직의 제작·현장 운영 일정 조율","BLACKSTORM 시리즈 B·브릿지 투자 유치 과정에서 IR 자료 준비, 투자사 커뮤니케이션 및 후속 요청 대응을 수행하며 실제 투자 유치에 기여","CBT 이용자 문의·커뮤니티 반응·사업 지표를 검토하여 개선 과제를 정리하고 북미·유럽 출시 전략 수립 지원"],
-      note:"사업 자료·행사 시안·운영 리포트에서 직접 수행한 기획·조율 역할을 중심으로 정리했습니다."
-    },
-    {
-      id:"wemix",index:"03",title:"WEMIX PLAY",company:"WEMADE",period:"2023 — 2024",
+      id:"wemix",index:"01",title:"WEMIX PLAY",company:"WEMADE",period:"2023 — 2024",
       category:"PLATFORM · PARTNERSHIP",image:"assets/projects/wemix.jpg",fallback:"assets/projects/wemix.jpg",
       highlight:"19개 글로벌 게임 온보딩과 운영 프로세스 표준화",summary:"영어권 글로벌 게임 19개의 온보딩을 병행 관리하며 개발사와 내부 조직 간 일정·요구사항·이슈를 조율하고 운영 프로세스를 개선했습니다.",
       result:"19개 게임 온보딩 · 프로젝트별 프로세스 및 체크리스트 관리 · NFT 판매 성공률 20% → 80%",tags:["Partnership","Product Proposal","Game Evaluation"],
@@ -110,12 +94,28 @@ window.PORTFOLIO_DATA = {
       note:"온보딩 19건의 개별 증빙은 없으므로, 경력상의 관리 규모와 실제 검토 사례를 구분해 제시합니다."
     },
     {
-      id:"archeworld",index:"04",title:"ARCHEWORLD",company:"XLGAMES",period:"2022 — 2023",
+      id:"archeworld",index:"02",title:"ARCHEWORLD",company:"XLGAMES",period:"2022 — 2023",
       category:"GLOBAL EXPANSION · MARKETING",image:"assets/projects/archeworld.jpg",fallback:"assets/projects/archeworld.jpg",
       highlight:"LATAM 신규 권역 진출과 글로벌 이용자 리텐션 개선",summary:"SEA 서비스 성과를 기반으로 LATAM 신규 권역 진출을 제안하고, 현지화·마케팅·커뮤니티 운영을 조율했습니다. 국가별 Discord 운영 개선을 통해 이용자 리텐션 향상에 기여했습니다.",
       result:"LATAM 서비스 확장 · 글로벌 커뮤니티 약 13만 명 · 리텐션 약 15% 개선",tags:["Market Research","Performance Marketing","Community"],
       contributions:["SEA 서비스 성과·IP 인지도·규제 환경을 분석해 LATAM 신규 시장 진출 전략을 제안하고 현지 출시 추진","국가별 퍼블리싱·현지화·마케팅·커뮤니티 업무를 조율하고 사전예약부터 정식 출시까지 일정 관리","글로벌 커뮤니티 약 13만 명 규모 운영, 국가별 Discord 운영 방식 개선 후 이용자 리텐션 약 15% 향상","NFT 프로모션의 글로벌 인플루언서 발굴·계약·정산·콘텐츠 제작 및 외부 파트너 협업 관리","Reddit·Discord·Fandom 등 글로벌 커뮤니티 운영 정책과 국가별 이용자 커뮤니케이션 방향 수립","국가·매체별 마케팅 성과와 이용자 반응을 분석해 서비스 확장 및 커뮤니티 활성화 개선 방향 도출"],
       note:"2022년 런칭 마케팅 보고서와 LATAM 진출을 위한 시장조사는 서로 다른 시기의 자료입니다."
+    },
+    {
+      id:"night-crows",index:"03",title:"NIGHT CROWS GLOBAL",company:"MADNGINE",period:"2025 — PRESENT",
+      category:"PRODUCT · LIVE SERVICE · WEB3",image:"assets/projects/night-crows.jpg",fallback:"assets/projects/night-crows.jpg",
+      highlight:"글로벌 라이브 서비스 지표 분석과 시즌 콘텐츠 운영",summary:"DAU·MAU·PU 및 이용자 행동 데이터를 분석하고, 시즌 장비 BM 기획부터 개발 협업·QA·출시까지 글로벌 라이브 서비스 운영을 관리했습니다.",
+      result:"5개 시즌 출시 관리 · 신규 BM 및 토큰 경제 구조 검토",tags:["Product Planning","System Design","Data Analysis"],
+      contributions:["시즌 2~6 장비의 효과·능력치·성장 구조를 검토하고, 기획부터 개발 협업·QA·출시까지 총 5개 시즌의 전 과정 관리","개발팀과 글로벌 퍼블리셔 WEMADE 사이에서 시즌별 요구사항·밸런스 조정안·출시 일정 및 주요 이슈 조율","NFT Staking Web Game의 콘셉트·기능 구조·보상 계산식을 기획하고, 퍼블리셔 개발 조직과 협업해 서비스 출시 추진","DAU·MAU·PU와 토큰 소비·현금화 이용자 데이터를 분석하여 신규 토큰 경제 구조 및 디지털자산 정책 방향 제안","신규 BM 운영 지표와 토큰 경제 변화를 검토하고, 후속 시즌의 콘텐츠·밸런스 개선 방향 도출"],
+      note:"다양한 운영·경제 분석 자료를 대표 사례와 추가 연구로 구분해 배치했습니다."
+    },
+    {
+      id:"rememento",index:"04",title:"REMEMENTO – WHITE SHADOW",company:"BLACKSTORM",period:"2024 — 2025",
+      category:"LAUNCH · BUSINESS · OPERATIONS",image:"assets/projects/rememento.webp",fallback:"assets/projects/rememento.webp",
+      highlight:"글로벌 출시 준비와 Workflow·운영툴 개선",summary:"신작 RPG의 출시 준비와 사업 자료, 오프라인 행사, CBT 피드백 및 주요 서비스 지표 검토를 지원했습니다.",
+      result:"국내 출시·AGF 2024 · CBT 이슈 대응",tags:["Launch Management","Event Planning","KPI"],
+      contributions:["국내 출시 전략과 마스터 일정을 수립하고, 개발·QA·운영·현지화 조직 간 업무 의존성과 출시 준비 일정 관리","Epic Games 북미 담당자와 협업하며 SDK 연동, 빌드 제출, 플랫폼 심사 및 개발자 콘솔 운영 등 출시 실무 담당","운영 효율화를 위한 Workflow 개선 및 운영툴 기능·요구사항 기획, 유관 부서 간 업무 프로세스와 서비스 대응 체계 정비","AGF 2024 전시 부스·굿즈·프로모션을 기획하고 외부 제작사 및 내부 조직의 제작·현장 운영 일정 조율","BLACKSTORM 시리즈 B·브릿지 투자 유치 과정에서 IR 자료 준비, 투자사 커뮤니케이션 및 후속 요청 대응을 수행하며 실제 투자 유치에 기여","CBT 이용자 문의·커뮤니티 반응·사업 지표를 검토하여 개선 과제를 정리하고 북미·유럽 출시 전략 수립 지원"],
+      note:"사업 자료·행사 시안·운영 리포트에서 직접 수행한 기획·조율 역할을 중심으로 정리했습니다."
     },
     {
       id:"archeage",index:"05",title:"ARCHEAGE",company:"XLGAMES",period:"2022 — 2023",
